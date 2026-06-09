@@ -5,7 +5,7 @@ This repository contains Java projects completed as part of my Java Development 
 ## 1. Number Game
 A console-based game where the user guesses a randomly generated number within a limited number of attempts.
 
-** Features:
+Features:
 * Random number generation
 * User input handling
 * Hint system (Too High / Too Low)
@@ -15,7 +15,7 @@ A console-based game where the user guesses a randomly generated number within a
 ## 2. Student Grade Calculator
 A Java application that calculates total marks, average percentage, and grade based on marks entered by the user.
 
-** Features:
+Features:
 * Input marks for multiple subjects
 * Calculate total marks
 * Calculate average percentage
@@ -25,7 +25,7 @@ A Java application that calculates total marks, average percentage, and grade ba
 ## 3. ATM Interface
 A console-based ATM simulation that allows users to perform banking operations.
 
-** Features:
+Features:
 * Check account balance
 * Deposit money
 * Withdraw money
